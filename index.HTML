@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión y Desarrollo Empresarial</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header / Navegación -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-container">
+                    <img src="IMG/logo.webp" alt="Gestión y Desarrollo Empresarial" class="logo" id="logo">
+                </div>
+                <nav class="nav">
+                        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </button>
+                    <ul class="nav-list">
+                        <li><a href="#inicio" class="nav-link" data-section="inicio">Inicio</a></li>
+                        <li><a href="#servicios" class="nav-link" data-section="servicios">Servicios</a></li>
+                        <li><a href="#nosotros" class="nav-link" data-section="nosotros">Nosotros</a></li>
+                        <li><a href="#contacto" class="nav-link" data-section="contacto">Contacto</a></li>
+                        <li><a href="#contacto" class="btn-cotiza">Cotiza aquí</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sección Hero / Inicio -->
+    <section id="inicio" class="hero" data-background="background.webp">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Gestión empresarial con enfoque estratégico y humano</h1>
+                <p class="hero-subtitle">Consultoría, auditorías y formación para empresas que buscan orden, cumplimiento y sostenibilidad.</p>
+                <div class="hero-buttons">
+                    <a href="#contacto" class="btn btn-primary">Solicitar diagnóstico</a>
+                    <a href="https://wa.me/" class="btn btn-secondary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                        </svg>
+                        Hablar por WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Nuestro Enfoque -->
+    <section class="enfoque">
+        <div class="container">
+            <h2 class="section-title">Nuestro enfoque</h2>
+            <p class="section-intro">Acompañamos a las empresas más allá del cumplimiento, entendiendo su contexto, fortaleciendo sus procesos y potenciando su talento humano.</p>
+            <div class="enfoque-grid">
+                <div class="enfoque-item">
+                    <div class="enfoque-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                            <path d="M2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3 class="enfoque-title">Enfoque estratégico</h3>
+                </div>
+                <div class="enfoque-item">
+                    <div class="enfoque-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <h3 class="enfoque-title">Acompañamiento cercano</h3>
+                </div>
+                <div class="enfoque-item">
+                    <div class="enfoque-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                            <polyline points="14 2 14 8 20 8"/>
+                            <line x1="16" y1="13" x2="8" y2="13"/>
+                            <line x1="16" y1="17" x2="8" y2="17"/>
+                            <polyline points="10 9 9 9 8 9"/>
+                        </svg>
+                    </div>
+                    <h3 class="enfoque-title">Soluciones a la medida</h3>
+                </div>
+                <div class="enfoque-item">
+                    <div class="enfoque-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                        </svg>
+                    </div>
+                    <h3 class="enfoque-title">Visión humana de la gestión empresarial</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Qué Hacemos -->
+    <section class="que-hacemos">
+        <div class="container">
+            <h2 class="section-title">Qué hacemos</h2>
+            <div class="servicios-preview">
+                <div class="servicio-card">
+                    <h3>Sistemas de gestión</h3>
+                </div>
+                <div class="servicio-card">
+                    <h3>Evaluaciones e inspecciones técnicas</h3>
+                </div>
+                <div class="servicio-card">
+                    <h3>Auditorías</h3>
+                </div>
+                <div class="servicio-card">
+                    <h3>Formación empresarial</h3>
+                </div>
+                <div class="servicio-card">
+                    <h3>Desarrollo del talento humano</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Cómo Acompañamos -->
+    <section class="como-acompanamos">
+        <div class="container">
+            <h2 class="section-title">Cómo acompañamos a las empresas</h2>
+            <div class="proceso-grid">
+                <div class="proceso-step">
+                    <div class="step-number">1</div>
+                    <h3>Escuchamos y entendemos la necesidad</h3>
+                </div>
+                <div class="proceso-step">
+                    <div class="step-number">2</div>
+                    <h3>Analizamos el contexto y los riesgos</h3>
+                </div>
+                <div class="proceso-step">
+                    <div class="step-number">3</div>
+                    <h3>Acompañamos la implementación</h3>
+                </div>
+                <div class="proceso-step">
+                    <div class="step-number">4</div>
+                    <h3>Fortalecemos para la sostenibilidad</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Final Home -->
+    <section class="cta-home">
+        <div class="container">
+            <h2 class="cta-title">¿Buscas un aliado estratégico para fortalecer la gestión de tu empresa?</h2>
+            <div class="cta-buttons">
+                <a href="#contacto" class="btn btn-primary">Solicitar diagnóstico</a>
+                <a href="https://wa.me/" class="btn btn-secondary">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                    </svg>
+                    Hablar por WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Servicios -->
+    <section id="servicios" class="servicios" data-background="services.png">
+        <div class="servicios-overlay"></div>
+        <div class="container">
+            <h2 class="section-title-white">Servicios</h2>
+            
+            <!-- Sistemas de Gestión -->
+            <div class="servicio-detalle">
+                <h3 class="servicio-subtitle">Sistemas de Gestión</h3>
+                <p class="servicio-texto">Acompañamos a las organizaciones en la implementación, actualización y mejora de sistemas de gestión, alineados al cumplimiento normativo y a la realidad operativa de cada empresa.</p>
+                <ul class="servicio-lista">
+                    <li>Sistema de Gestión de la Calidad – ISO 9001:2015</li>
+                    <li>Sistema de Gestión Ambiental – ISO 14001:2015</li>
+                    <li>Sistema de Gestión de Seguridad y Salud en el Trabajo (SG-SST)</li>
+                    <li>Sistema de Gestión de Seguridad Vial</li>
+                    <li>Continuidad del negocio</li>
+                    <li>SARLAFT / SARFAFT</li>
+                    <li>SAGRILAFT</li>
+                    <li>PTEE</li>
+                </ul>
+            </div>
+
+            <!-- Evaluaciones, diagnósticos e inspecciones -->
+            <div class="servicio-detalle">
+                <h3 class="servicio-subtitle">Evaluaciones, diagnósticos e inspecciones</h3>
+                <p class="servicio-texto">Realizamos evaluaciones técnicas que permiten identificar riesgos, brechas y oportunidades de mejora en las condiciones laborales y ambientales.</p>
+                <ul class="servicio-lista">
+                    <li>Diagnóstico de riesgo psicosocial</li>
+                    <li>Inspección ergonómica de puestos de trabajo</li>
+                    <li>Inspección ambiental de iluminación</li>
+                    <li>Diagnósticos de cumplimiento normativo</li>
+                </ul>
+            </div>
+
+            <!-- Auditorías -->
+            <div class="servicio-detalle">
+                <h3 class="servicio-subtitle">Auditorías</h3>
+                <p class="servicio-texto">La auditoría como herramienta de mejora y toma de decisiones.</p>
+                <ul class="servicio-lista">
+                    <li>Auditorías internas</li>
+                    <li>Auditorías de diagnóstico</li>
+                    <li>Auditorías de segunda parte</li>
+                    <li>Auditorías de seguimiento y mejora continua</li>
+                </ul>
+            </div>
+
+            <!-- Formación empresarial -->
+            <div class="servicio-detalle">
+                <h3 class="servicio-subtitle">Formación empresarial</h3>
+                <p class="servicio-texto">Diseñamos capacitaciones alineadas a los riesgos y necesidades propias de cada organización.</p>
+                <ul class="servicio-lista">
+                    <li>Auditor interno</li>
+                    <li>Gestión del cambio</li>
+                    <li>Identificación de peligros y evaluación de riesgos</li>
+                    <li>Gestión del riesgo</li>
+                    <li>Factores de riesgo psicosocial</li>
+                    <li>Indicadores de gestión</li>
+                    <li>Acciones correctivas y mejora continua</li>
+                    <li>Capacitaciones según los riesgos propios de la organización</li>
+                </ul>
+            </div>
+
+            <!-- Desarrollo del talento humano -->
+            <div class="servicio-detalle">
+                <h3 class="servicio-subtitle">Desarrollo del talento humano</h3>
+                <p class="servicio-texto">Fortalecemos el talento humano como eje fundamental de organizaciones sostenibles.</p>
+                <ul class="servicio-lista">
+                    <li>Selección de personal</li>
+                    <li>Evaluación por competencias</li>
+                    <li>Fortalecimiento de habilidades y competencias laborales</li>
+                    <li>Identificación de factores que afectan el desempeño</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Nosotros -->
+    <section id="nosotros" class="nosotros" data-background="us.png">
+        <div class="nosotros-overlay"></div>
+        <div class="container">
+            <h2 class="section-title-white">Nosotros</h2>
+            
+            <div class="nosotros-content">
+                <div class="nosotros-block">
+                    <h3 class="nosotros-subtitle">Quiénes somos</h3>
+                    <p class="nosotros-texto">Gestión y Desarrollo Empresarial es una organización especializada que actúa como aliado estratégico de las empresas, acompañándolas más allá del cumplimiento, fortaleciendo sus procesos, su talento humano y su sostenibilidad en el tiempo.</p>
+                </div>
+
+                <div class="nosotros-block">
+                    <h3 class="nosotros-subtitle">Misión</h3>
+                    <p class="nosotros-texto">Acompañar a las empresas en el fortalecimiento de sus procesos y su talento humano, a través de soluciones en gestión empresarial alineadas al cumplimiento normativo, la mejora continua y la sostenibilidad, actuando como un aliado estratégico en su desarrollo organizacional.</p>
+                </div>
+
+                <div class="nosotros-block">
+                    <h3 class="nosotros-subtitle">Visión 2030</h3>
+                    <p class="nosotros-texto">Para el año 2030, ser una organización referente a nivel nacional en gestión empresarial, reconocida por su impacto en el fortalecimiento de los procesos, el desarrollo del talento humano y la sostenibilidad de las empresas, consolidándonos como un aliado estratégico clave para su crecimiento y permanencia en el tiempo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="contacto" data-background="contact.png">
+        <div class="contacto-overlay"></div>
+        <div class="container">
+            <h2 class="section-title-white">Contacto</h2>
+            <p class="contacto-intro">¿Necesitas apoyo en la gestión de tu empresa?<br>Déjanos tus datos y nos pondremos en contacto contigo.</p>
+            
+            <div class="contacto-content">
+                <div class="contacto-info">
+                    <h3>Puedes contactarnos por:</h3>
+                    <div class="info-item">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                            <polyline points="22,6 12,13 2,6"/>
+                        </svg>
+                        <a href="mailto:info@gestionydesarrolloempresarial.com">info@gestionydesarrolloempresarial.com</a>
+                    </div>
+                    <div class="info-item">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                        </svg>
+                        <a href="https://wa.me/" target="_blank">WhatsApp Business</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="IMG/logo.png" alt="Gestión y Desarrollo Empresarial">
+                </div>
+                <div class="footer-text">
+                    <p>&copy; 2025 Gestión y Desarrollo Empresarial. Todos los derechos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Cotiza Aquí -->
+    <div id="modalCotiza" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h2 class="modal-title">Solicita tu cotización</h2>
+            <p class="modal-subtitle">Déjanos tus datos y nos pondremos en contacto contigo</p>
+            
+            <form id="cotizaForm" class="modal-form">
+                <div class="form-group">
+                    <label for="modal-empresa">Empresa *</label>
+                    <input type="text" id="modal-empresa" name="empresa" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="modal-nombre">Nombre completo *</label>
+                    <input type="text" id="modal-nombre" name="nombre" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="modal-email">Correo electrónico *</label>
+                    <input type="email" id="modal-email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="modal-telefono">Teléfono</label>
+                    <input type="tel" id="modal-telefono" name="telefono">
+                </div>
+                
+                <div class="form-group">
+                    <label for="modal-servicio">Servicio de interés *</label>
+                    <select id="modal-servicio" name="servicio" required>
+                        <option value="">Selecciona un servicio</option>
+                        <option value="sistemas-gestion">Sistemas de gestión</option>
+                        <option value="evaluaciones">Evaluaciones e inspecciones</option>
+                        <option value="auditorias">Auditorías</option>
+                        <option value="formacion">Formación empresarial</option>
+                        <option value="talento-humano">Desarrollo del talento humano</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="modal-mensaje">Mensaje</label>
+                    <textarea id="modal-mensaje" name="mensaje" rows="4"></textarea>
+                </div>
+                
+                <button type="submit" class="btn btn-primary btn-modal-submit">Enviar solicitud</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="JS/main.js"></script>
+</body>
+</html>
